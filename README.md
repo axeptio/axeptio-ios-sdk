@@ -2,27 +2,56 @@
 
 # Axeptio SDK
 
+> **Status: LTS.** 2.5.2 is the long-term-support version of the legacy iOS SDK: it works, but known bugs are not always fixed and it gets no new features. Versions older than 2.5.2 are deprecated: upgrade at least to 2.5.2.
+> For a new integration, or an app on iOS 17 or later, use the [native iOS SDK](https://github.com/axeptio/native-ios-sdk).
 
-![License](https://img.shields.io/badge/license-Apache%202.0-blue) ![iOS version >= 15](https://img.shields.io/badge/iOS%20version-%3E%3D%2015-green) ![Platform](https://img.shields.io/badge/platform-iOS-blue) ![GitHub Stars](https://img.shields.io/github/stars/axeptio/sample-app-ios?style=social) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue) ![iOS version >= 15](https://img.shields.io/badge/iOS%20version-%3E%3D%2015-green) ![Platform](https://img.shields.io/badge/platform-iOS-blue) ![GitHub Stars](https://img.shields.io/github/stars/axeptio/sample-app-ios?style=social) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 The Axeptio SDK for iOS allows applications to seamlessly ask for and collect user consent for data processing in compliance with privacy regulations.
 
 ## 📑 Table of Contents
 1. [Supported Standards](#supported-standards)
 2. [Implementation](#implementation)
-3. [Features](#features)
-4. [License](#license)
+3. [Install](#install)
+4. [Releases](#releases)
+5. [Features](#features)
+6. [License](#license)
 <br><br><br>
 ## Supported Standards
 The **Axeptio CMP SDK for iOS** supports the following consent management frameworks and standards:
 
-* IAB TCF v1 (Transparency and Consent Framework)
-* IAB TCF v2 (Transparency and Consent Framework)
+* IAB TCF v2.2 (Transparency and Consent Framework)
 * Google Consent Mode v2
 <br><br><br>
 ## 🚀Implementation
 
 For detailed instructions on how to implement and configure the Axeptio SDK in your iOS application, please refer to the official [SDK implementation guide](https://github.com/axeptio/sample-app-ios).
+<br><br><br>
+## Install
+
+### Swift Package Manager
+
+```swift
+.package(url: "https://github.com/axeptio/axeptio-ios-sdk.git", exact: "2.5.2")
+```
+
+### CocoaPods
+
+CocoaPods trunk stops at 2.5.1: 2.5.2 is not published there. Use Swift Package Manager to install 2.5.2.
+
+For the full integration guide, see [sample-app-ios](https://github.com/axeptio/sample-app-ios).
+<br><br><br>
+## Releases
+Latest release: **2.5.2** (LTS)
+
+| Version | Release notes |
+|---|---|
+| 2.5.2 | [notes](releases/2.5.2.md) |
+| 2.5.1 | [notes](releases/2.5.1.md) |
+| 2.5.0 | [notes](releases/2.5.0.md) |
+| 2.4.0 | [notes](releases/2.4.0.md) |
+| 2.3.0 | [notes](releases/2.3.0.md) |
+| 2.3.0-beta.2 | [notes](releases/2.3.0-beta.2.md) |
 <br><br><br>
 ## Features
 - Easy integration with your iOS application.
@@ -34,4 +63,4 @@ For detailed instructions on how to implement and configure the Axeptio SDK in y
 - Fully customizable to meet specific application requirements.
 <br><br><br>
 ## ⚖License
-The **Axeptio SDK** is available under the **MIT License**. For more details, please refer to the [License](https://github.com/axeptio/axeptio-ios-sdk/blob/Update-READme/LICENSE) file.
+The **Axeptio SDK** is available under the **MIT License**. For more details, please refer to the [LICENSE](LICENSE) file.
