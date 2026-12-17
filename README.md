@@ -37,7 +37,12 @@ For detailed instructions on how to implement and configure the Axeptio SDK in y
 
 ### CocoaPods
 
-CocoaPods trunk stops at 2.5.1: 2.5.2 is not published there. Use Swift Package Manager to install 2.5.2.
+CocoaPods trunk stops at 2.5.1, which is deprecated: 2.5.2 is not published there. To move to Swift Package Manager:
+
+1. Remove `pod 'AxeptioIOSSDK'` from your Podfile, then run `pod install`.
+2. In Xcode, add the Swift package `https://github.com/axeptio/axeptio-ios-sdk.git`, exact version `2.5.2`.
+
+CocoaPods and Swift Package Manager can coexist in the same project.
 
 For the full integration guide, see [sample-app-ios](https://github.com/axeptio/sample-app-ios).
 <br><br><br>
